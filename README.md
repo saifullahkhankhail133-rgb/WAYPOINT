@@ -3,10 +3,6 @@
 Programming for AI Lab project (AI Fall 2025, Yellow), semester 3.
 Group members: Muhammad Bilal, Saifullah Khan and Hassan Khan.
 
-PAF-IAST Smart Campus Navigation, rebuilt so the whole project is Python.
-The previous HTML/CSS/JavaScript frontend, `pywebview` window and custom
-HTTP server have been removed and replaced with a Streamlit interface.
-
 ## Technologies and design
 
 | Requirement | Where it is in this project |
