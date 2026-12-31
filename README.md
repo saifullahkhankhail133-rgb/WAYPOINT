@@ -2,13 +2,12 @@
 
 Programming for AI Lab project (AI Fall 2025, Yellow), semester 3.
 Group members: Muhammad Bilal, Saifullah Khan and Hassan Khan.
-Instructor: Mr Nafees Ahmad.
 
 PAF-IAST Smart Campus Navigation, rebuilt so the whole project is Python.
 The previous HTML/CSS/JavaScript frontend, `pywebview` window and custom
 HTTP server have been removed and replaced with a Streamlit interface.
 
-## How it meets the lab instructions (labs 1–13)
+## Technologies and design
 
 | Requirement | Where it is in this project |
 |---|---|
@@ -61,17 +60,6 @@ Then open the local address Streamlit prints (usually http://localhost:8501).
 ```bat
 python -m unittest discover -s tests -v
 ```
-
-## Viva flow
-
-`data/*.csv` → `CampusDataLoader` (Pandas cleaning) → `Place`/`Edge` objects →
-`CampusGraph` (NumPy distances, rule-based costs) → `AStarPlanner`
-(`f(n) = g(n) + h(n)`) → `WaypointService` → Streamlit map, comparison,
-trace and exports.
-
-Example evidence: Main Gate → Student Centre is about **608 m** with both
-algorithms, but A* visits **12 nodes** while Dijkstra visits **23**, because
-the heuristic guides A* towards the goal.
 
 ## Honest limitations
 
