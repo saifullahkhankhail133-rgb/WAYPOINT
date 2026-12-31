@@ -71,3 +71,4 @@ python -m unittest discover -s tests -v
   use them immediately.
 - Path geometry is straight lines between place centres; the original bend
   points were empty for every edge.
+
